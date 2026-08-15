@@ -1,0 +1,66 @@
+[
+  {
+    "op": "fill_rect",
+    "x": 0,
+    "y": 9,
+    "width": 32,
+    "height": 14,
+    "color": "#176c48aa"
+  },
+  {
+    "op": "fill_rect",
+    "x": 0,
+    "y": 11,
+    "width": 32,
+    "height": 10,
+    "color": "#2fd07aff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 5,
+    "y": 14,
+    "width": 2,
+    "height": 4,
+    "color": "#1a9d60ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 13,
+    "y": 14,
+    "width": 2,
+    "height": 4,
+    "color": "#1a9d60ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 21,
+    "y": 14,
+    "width": 2,
+    "height": 4,
+    "color": "#1a9d60ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 29,
+    "y": 14,
+    "width": 2,
+    "height": 4,
+    "color": "#1a9d60ff"
+  },
+  {
+    "op": "line",
+    "x0": 0,
+    "y0": 11,
+    "x1": 31,
+    "y1": 11,
+    "color": "#62eca0ff"
+  },
+  {
+    "op": "line",
+    "x0": 1,
+    "y0": 20,
+    "x1": 30,
+    "y1": 20,
+    "color": "#168e58ff"
+  }
+]

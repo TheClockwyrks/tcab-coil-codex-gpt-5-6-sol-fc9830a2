@@ -1,0 +1,48 @@
+[
+  {
+    "op": "fill_rect",
+    "x": 3,
+    "y": 7,
+    "width": 25,
+    "height": 18,
+    "color": "#267b4faa"
+  },
+  {
+    "op": "fill_rect",
+    "x": 5,
+    "y": 9,
+    "width": 23,
+    "height": 14,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 25,
+    "y": 12,
+    "width": 5,
+    "height": 8,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 14,
+    "y": 10,
+    "width": 3,
+    "height": 3,
+    "color": "#e6edf3ff"
+  },
+  {
+    "op": "set_pixel",
+    "x": 16,
+    "y": 11,
+    "color": "#0b0e14ff"
+  },
+  {
+    "op": "line",
+    "x0": 25,
+    "y0": 16,
+    "x1": 31,
+    "y1": 16,
+    "color": "#0b0e14ff"
+  }
+]
